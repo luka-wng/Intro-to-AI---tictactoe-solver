@@ -15,4 +15,4 @@ gcc main.c -o tictactoe -O2
 (On Windows with Dev-C++: open main.c, then press F11.)
 
 ## Author
-Nguyễn Thanh Quang - 
+Nguyễn Thanh Quang - 202517052
